@@ -1,6 +1,6 @@
 {
   "name": "agentic-hardware-control",
-  "description": "Agentic Hardware Control (AHC): one Claude Code plugin that lets agents drive lab robots (simulated Hamilton STARlet and Opentrons OT-2).",
+  "description": "Agentic Hardware Control (AHC): one Claude Code plugin that lets agents drive lab robots (Hamilton STARlet and Opentrons OT-2, simulated or real).",
   "owner": {
     "name": "xthomaswang"
   },
